@@ -1,0 +1,64 @@
+# ============================================================
+# AniMindLab .gitignore
+# ============================================================
+
+# ---------- Python ----------
+__pycache__/
+*.py[codz]
+*.so
+*.egg
+*.egg-info/
+build/
+dist/
+sdist/
+wheels/
+*.whl
+pip-wheel-metadata/
+*.manifest
+*.spec
+
+# ---------- Virtual environments ----------
+.venv/
+venv/
+ENV/
+env/
+
+# ---------- Environment / secrets ----------
+.env
+.envrc
+
+# ---------- ML artifacts ----------
+checkpoints/
+wandb/
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.bin
+mlruns/
+lightning_logs/
+
+# ---------- Data files ----------
+# Large data files (keep tracked copies in specific dirs if needed)
+*.sqlite
+*.parquet
+*.jsonl
+
+# ---------- Jupyter ----------
+.ipynb_checkpoints/
+
+# ---------- IDE / editor ----------
+.idea/
+.vscode/
+.ruff_cache/
+*.swp
+*.swo
+*~
+
+# ---------- OS ----------
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# ---------- Output ----------
+output/
